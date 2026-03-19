@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+*.pyc
+__pycache__/
+
+# Archivos de base de datos
+db.sqlite3
+
+# Archivos de configuración locales
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Archivos de migraciones compilados
+*/migrations/__pycache__/
+
+# Archivos estáticos generados
+staticfiles/

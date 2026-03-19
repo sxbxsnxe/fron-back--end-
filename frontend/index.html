@@ -1,0 +1,35 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+    <meta charset="UTF-8">
+    <title>Motrikids - Frontend</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <h1>Motrikids</h1>
+
+    <section>
+        <h2>Lista de Niños</h2>
+        <button onclick="getNinos()">Cargar Niños</button>
+        <ul id="lista-ninos"></ul>
+    </section>
+
+    <section>
+        <h2>Registrar Niño</h2>
+        <form id="form-nino">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="number" id="edad" placeholder="Edad" required>
+        <button type="submit">Crear Niño</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Buscar Niño por ID</h2>
+        <input type="number" id="buscar-id" placeholder="ID del niño">
+        <button onclick="getNinoById()">Buscar</button>
+        <div id="detalle-nino"></div>
+    </section>
+
+    <script src="app.js"></script>
+    </body>
+    </html>
